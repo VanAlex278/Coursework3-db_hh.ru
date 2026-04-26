@@ -1,0 +1,29 @@
+[project]
+name = "hh-bd-project"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Van Alex",email = "van_alexandr@rambler.ru"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "python-dotenv (>=1.2.2,<2.0.0)",
+    "requests (>=2.33.1,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.group.lint.dependencies]
+flake8 = "^7.3.0"
+mypy = "^1.20.2"
+black = "^26.3.1"
+isort = "^8.0.1"
+
+
+[tool.poetry.group.dev.dependencies]
+pytest-cov = "^7.1.0"
+
